@@ -1,0 +1,8 @@
+{
+  "name": "Transcript Study Notes",
+  "description": "An application that transcribes audio from meetings into text notes in real-time and provides a summary of the transcript.",
+  "requestFramePermissions": [
+    "microphone",
+    "display-capture"
+  ]
+}
